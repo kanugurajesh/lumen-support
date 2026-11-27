@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/.env
+backend/data/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Tooling
+.playwright-mcp/
+*.log
+
+# Demo recorder
+demo/.venv/
+demo/.work/
